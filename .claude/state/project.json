@@ -1,0 +1,25 @@
+{
+  "name": "hp-easy-page",
+  "description": "이지네트웍스(easynetworks.kr) 메인화면 카피 샘플 페이지",
+  "domain": "general",
+  "techStack": {
+    "backend": "none",
+    "frontend": "nextjs",
+    "database": "none",
+    "cache": "none",
+    "messageQueue": "none",
+    "infrastructure": "docker-compose"
+  },
+  "agents": ["pm", "frontend", "code-reviewer"],
+  "conventions": {
+    "taskPrefix": "TASK",
+    "branchStrategy": "git-flow",
+    "commitFormat": "conventional",
+    "prLineLimit": 500,
+    "testCoverage": 80,
+    "workflowProfile": "fast"
+  },
+  "createdAt": "2026-03-17T00:00:00Z",
+  "kitVersion": "1.33.1",
+  "kitSource": "https://github.com/wejsa/ai-crew-kit.git"
+}
